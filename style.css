@@ -1,0 +1,121 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #fff;
+  background: #0a0f2c;
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: linear-gradient(to right, #0a0f2c, #1c2a5e);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff9800;
+}
+
+.nav-links a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: #ff9800;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1581092335340-1b4a4a962a9a') no-repeat center center/cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 2rem;
+  border-radius: 6px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #ff9800;
+}
+
+.tagline {
+  font-size: 1rem;
+  margin: 0.5rem 0;
+}
+
+.hero-text {
+  font-size: 1.3rem;
+  margin: 1rem 0;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff9800;
+  color: #000;
+  padding: 0.6rem 1.2rem;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #e68900;
+}
+
+/* Capabilities Section */
+.capabilities {
+  padding: 4rem 2rem;
+  background: #0a0f2c;
+}
+
+.capabilities h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #ff9800;
+}
+
+.capability-item {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #1c2a5e;
+  padding: 2rem;
+  border-radius: 6px;
+}
+
+.capability-item h3 {
+  color: #ff9800;
+  margin-bottom: 1rem;
+}
+
+.capability-item p {
+  font-size: 1rem;
+  color: #ddd;
+}
