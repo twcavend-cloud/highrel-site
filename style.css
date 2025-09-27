@@ -1,4 +1,4 @@
-/* Reset */
+
 * {
   margin: 0;
   padding: 0;
@@ -12,7 +12,6 @@ body {
   background: #0a0f2c;
 }
 
-/* Header */
 .site-header {
   display: flex;
   justify-content: space-between;
@@ -43,7 +42,6 @@ body {
   color: #ff9800;
 }
 
-/* Hero Section */
 .hero {
   height: 100vh;
   background: url('https://images.unsplash.com/photo-1581092335340-1b4a4a962a9a') no-repeat center center/cover;
@@ -89,7 +87,6 @@ body {
   background: #e68900;
 }
 
-/* Capabilities Section */
 .capabilities {
   padding: 4rem 2rem;
   background: #0a0f2c;
@@ -119,3 +116,4 @@ body {
   font-size: 1rem;
   color: #ddd;
 }
+
