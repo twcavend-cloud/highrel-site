@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Industries Served • HighRel, Inc.</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">HighRel, Inc.</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products &amp; Services</a>
+      <a href="industries.html" aria-current="page">Industries Served</a>
+      <a href="#">About</a>
+      <a href="mailto:info@highrel-inc.com">Contact</a>
+    </nav>
+  </header>
+
+  <section class="subhero">
+    <h1>Industries Served</h1>
+    <p>Precision and reliability across mission-critical markets.</p>
+  </section>
+
+  <main class="container">
+    <div class="grid">
+      <article class="card">
+        <h2>Aerospace &amp; Defense</h2>
+        <p>High-reliability hardware for flight and space environments where endurance and traceability are essential.</p>
+      </article>
+
+      <article class="card">
+        <h2>Automotive</h2>
+        <p>Boards and fixtures for power electronics, ADAS, and EV systems validated under aggressive thermal profiles.</p>
+      </article>
+
+      <article class="card">
+        <h2>Semiconductor</h2>
+        <p>Production-friendly designs for burn-in and HAST with stable performance and repeatable results.</p>
+      </article>
+
+      <article class="card">
+        <h2>Other Markets</h2>
+        <p>Medical, industrial, and research customers rely on our custom solutions for extreme environments.</p>
+      </article>
+    </div>
+
+    <section class="panel">
+      <h2>Why Teams Choose HighRel</h2>
+      <ul class="bullets">
+        <li>Proven designs for harsh environments</li>
+        <li>Responsive engineering and quick iterations</li>
+        <li>Documentation and manufacturing readiness</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> HighRel, Inc.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products & Services • HighRel, Inc.</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">HighRel, Inc.</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html" aria-current="page">Products &amp; Services</a>
+      <a href="industries.html">Industries Served</a>
+      <a href="#">About</a>
+      <a href="mailto:info@highrel-inc.com">Contact</a>
+    </nav>
+  </header>
+
+  <section class="subhero">
+    <h1>Products &amp; Services</h1>
+    <p>Boards, electronics, harnesses, and turnkey reliability solutions.</p>
+  </section>
+
+  <main class="container">
+    <!-- Product grid -->
+    <div class="grid">
+      <article class="card">
+        <h2>Burn-In Boards</h2>
+        <p>High-temp endurance designs with robust materials, reliable sockets, and stable layouts for long-duration tests.</p>
+        <p><a class="btn" href="mailto:info@highrel-inc.com?subject=Burn-In%20Boards%20Inquiry">Request Quote</a></p>
+      </article>
+
+      <article class="card">
+        <h2>HAST / THB Boards</h2>
+        <p>Boards for humidity and accelerated stress (85/85, THB) with conformal-coat options and rugged interconnects.</p>
+        <p><a class="btn" href="mailto:info@highrel-inc.com?subject=HAST%20THB%20Boards%20Inquiry">Request Quote</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Driver Boards</h2>
+        <p>Precision drivers and control electronics supporting high channel counts and unattended operation.</p>
+        <p><a class="btn" href="mailto:info@highrel-inc.com?subject=Driver%20Boards%20Inquiry">Request Quote</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Cable Assemblies</h2>
+        <p>Custom harnesses for chamber routing with high-reliability connectors and strain-relief features.</p>
+        <p><a class="btn" href="mailto:info@highrel-inc.com?subject=Cable%20Assemblies%20Inquiry">Request Quote</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Fixtures &amp; Mechanicals</h2>
+        <p>Frames, trays, and custom hardware designed for repeatability, airflow, and easy handling.</p>
+        <p><a class="btn" href="mailto:info@highrel-inc.com?subject=Fixtures%20%26%20Mechanicals%20Inquiry">Request Quote</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Turnkey Solutions</h2>
+        <p>Concept-to-delivery: mechanicals, boards, drivers, harnesses, and documentation integrated to your spec.</p>
+        <p><a class="btn" href="mailto:info@highrel-inc.com?subject=Turnkey%20Solutions%20Inquiry">Start a Project</a></p>
+      </article>
+    </div>
+
+    <!-- Quick comparison table -->
+    <section class="panel" style="margin-top:2rem">
+      <h2>At-a-Glance</h2>
+      <div class="table-scroll">
+        <table class="simple">
+          <thead>
+            <tr><th>Category</th><th>Typical Lead Time</th><th>Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Burn-In Boards</td><td>2–3 weeks</td><td>Standard footprints &amp; materials</td></tr>
+            <tr><td>HAST / THB Boards</td><td>3–4 weeks</td><td>Coating options available</td></tr>
+            <tr><td>Driver Boards</td><td>3–5 weeks</td><td>Channel count per spec</td></tr>
+            <tr><td>Cable Assemblies</td><td>2–4 weeks</td><td>Custom lengths &amp; connectors</td></tr>
+            <tr><td>Turnkey Solutions</td><td>4–8+ weeks</td><td>Design, build, integration</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> HighRel, Inc.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,43 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>HighRel, Inc.</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-  <!-- Header -->
   <header class="site-header">
     <div class="logo">HighRel, Inc.</div>
     <nav class="nav-links">
-      <a href="#">Home</a>
-      <a href="#">Learn More</a>
-      <a href="mailto:info@highrel-inc.com">info@highrel-inc.com</a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="products.html">Products &amp; Services</a>
+      <a href="industries.html">Industries Served</a>
+      <a href="#">About</a>
+      <a href="mailto:info@highrel-inc.com">Contact</a>
     </nav>
   </header>
 
-  <!-- Hero Section -->
   <section class="hero">
+    <video id="heroVideo" autoplay muted loop playsinline preload="auto">
+
+      <source src="Hero.mp4" type="video/mp4">
+
+    </video>
+
     <div class="hero-overlay">
       <h1>HighRel, Inc.</h1>
       <p class="tagline">Leader in Reliability Solutions since 1994</p>
-      <p class="hero-text">Burn-In, HAST, & Custom Reliability Solutions.<br>Built to Perform.</p>
-      <a href="#" class="btn">Learn More</a>
-    </div>
-  </section>
+      <p class="hero-text">Burn-In, HAST, &amp; Custom Reliability Solutions.<br/>Built to Perform.</p>
+      <a href="products.html" class="btn">Learn More</a>
+      <p class="fallback">
 
-  <!-- Capabilities Section -->
-  <section class="capabilities">
-    <h2>Capabilities</h2>
-    <div class="capability-item">
-      <h3>Reliability Test Boards & Electronics</h3>
-      <p>
-        Burn-In, HAST, THB, Power Temp Cycle, 85/85, and Driver Boards engineered for precision and reliability. 
-        Our boards are built to withstand the most demanding environments, ensuring that devices under test 
-        are validated for performance and long-term reliability.
       </p>
     </div>
   </section>
+
+  <section class="capabilities">
+    <h2>Capabilities</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Reliability Test Boards</h3>
+        <p>Burn-In, HAST/THB, Power Temp Cycle, and 85/85 boards engineered for precision and repeatability.</p>
+      </article>
+      <article class="card">
+        <h3>Driver Boards &amp; Electronics</h3>
+        <p>Rugged electronics and drivers designed for demanding environments and long-duration testing.</p>
+      </article>
+      <article class="card">
+        <h3>Custom Solutions</h3>
+        <p>Turnkey design and build—fixtures, harnesses, and integration to meet unique program needs.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> HighRel, Inc. • info@highrel-inc.com</p>
+  </footer>
+
+  
 </body>
 </html>
