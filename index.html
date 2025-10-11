@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>HighRel, Inc.</title>
+  <title>HighRel, Inc. — Reliability Test Boards & Custom Solutions</title>
+  <meta name="description" content="HighRel, Inc. provides Burn-In, HAST/THB, driver boards, cabling, and turnkey reliability test solutions. Built to perform for mission-critical industries." />
+  <meta name="keywords" content="Burn-In, HAST, THB, reliability testing, driver boards, burn-in boards, electronics, turnkey solutions" />
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
@@ -13,30 +15,25 @@
       <a href="index.html" aria-current="page">Home</a>
       <a href="products.html">Products &amp; Services</a>
       <a href="industries.html">Industries Served</a>
-      <a href="#">About</a>
-      <a href="mailto:info@highrel-inc.com">Contact</a>
+      <a href="contact.html">Contact / Quote</a>
+      <a href="mailto:info@highrel-inc.com">Email</a>
     </nav>
   </header>
 
   <section class="hero">
     <video id="heroVideo" autoplay muted loop playsinline preload="auto">
-
       <source src="Hero.mp4" type="video/mp4">
-
     </video>
-
     <div class="hero-overlay">
       <h1>HighRel, Inc.</h1>
       <p class="tagline">Leader in Reliability Solutions since 1994</p>
-      <p class="hero-text">Burn-In, HAST, &amp; Custom Reliability Solutions.<br/>Built to Perform.</p>
+      <p class="hero-text">Burn-In, HAST, &amp; Custom Reliability Solutions.<br>Built to Perform.</p>
       <a href="products.html" class="btn">Learn More</a>
-      <p class="fallback">
-
-      </p>
+      <p class="fallback">Video not loading? <a href="products.html">See capabilities</a>.</p>
     </div>
   </section>
 
-  <section class="capabilities">
+  <section class="capabilities container">
     <h2>Capabilities</h2>
     <div class="grid">
       <article class="card">
@@ -45,19 +42,18 @@
       </article>
       <article class="card">
         <h3>Driver Boards &amp; Electronics</h3>
-        <p>Rugged electronics and drivers designed for demanding environments and long-duration testing.</p>
+        <p>Rugged drivers designed for demanding environments and long-duration testing.</p>
       </article>
       <article class="card">
-        <h3>Custom Solutions</h3>
-        <p>Turnkey design and build—fixtures, harnesses, and integration to meet unique program needs.</p>
+        <h3>Custom Turnkey Solutions</h3>
+        <p>Fixtures, harnesses, documentation, and integration tailored to your program.</p>
       </article>
     </div>
   </section>
 
   <footer class="site-footer">
-    <p>© <span id="year"></span> HighRel, Inc. • info@highrel-inc.com</p>
+    <p>© <span id="year"></span> HighRel, Inc. • <a href="mailto:info@highrel-inc.com">info@highrel-inc.com</a></p>
   </footer>
-
-  
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
